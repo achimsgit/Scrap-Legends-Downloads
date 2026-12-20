@@ -1,7 +1,13 @@
 # Scrap Legends · Android-Download
 
-Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.3-de**. Dieses Repository
+Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.4-de**. Dieses Repository
 enthält öffentliche Downloads, Versionsinformationen und Lizenzhinweise.
+
+Die untere Leiste zeigt fünf große, neu gezeichnete Icons. Das Erfolgsalbum
+bietet **Erfolge / Quests / Erhalten**, Kategorie-Filter, echte Fortschrittsbalken,
+Belohnungsbilder und Einzel- oder Sammelabholung. Forschung und Weltkarte lassen
+sich als ausdrücklich gekennzeichnete **Konzeptvorschauen** öffnen; sie erzeugen
+keine neuen Wirtschaftsboni, Währungen oder Hof-Freischaltungen.
 
 Kompakte Werkstattzeilen mit Metallrahmen, warmem Licht, je einem roten Lager und
 separaten Materialsymbolen. Der lange Lagerweg bleibt erhalten; Arbeiter laufen
@@ -52,7 +58,7 @@ Download und Installation erfolgen über Browser und Android. Das Spiel funktion
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.3-de: `44e177b16b2d4878d831742ff26d0c89957cfb1b88ba58e86981c2e6aa70c246`
+SHA-256 der APK 0.4.4-de: `a964fa51c8cc6d79d0a5caf28016c9d36313a4b26e156974ffc0081b39fa45bc`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
