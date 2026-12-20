@@ -1,10 +1,14 @@
 # Scrap Legends · Android-Download
 
-Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.3.0-de**. Dieses Repository
+Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.0-de**. Dieses Repository
 enthält öffentliche Downloads, Versionsinformationen und Lizenzhinweise.
 
-Zehn Fahrrad-Werkstätten mit jeweils 800 Ausbaustufen, eigenen Managerporträts,
-Materialanzeigen und scrollbarem Schrottplatz. Frühere Scrapfinity-Spielstände
+Zehn Fahrrad-Ebenen bis Stufe 90 mit vier Teilverbesserungen je Stufe,
+30 zuweisbaren Arbeitern, kostenlosen Ziehungen, Fahrrad-Erfolgen und Quests.
+Offline-Fortschritt wirkt zu 20 %, maximal 20 Stunden je Abwesenheit.
+Lange Displays zeigen mehr vom scrollbaren Hof. Im regulären Test mit vier
+Sitzungen à zehn Minuten täglich dauerte der Vollausbau 20,25 Kalendertage.
+Die mögliche Gesamtproduktion endet bei rund 1.713 $/s. Frühere Scrapfinity-Spielstände
 werden automatisch übernommen; die App aktualisieren und vorher nicht deinstallieren.
 
 **[Aktuelle APK herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest/download/Scrap-Legends.apk)** · [Release mit Versionshinweisen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest)
@@ -27,7 +31,7 @@ Download und Installation erfolgen über Browser und Android. Das Spiel funktion
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.3.0-de: `7b08f11facddc7bad379d041d601ba5eeba123dde958e5a9a676e1aeddd1bf10`
+SHA-256 der APK 0.4.0-de: `53446a09b3501ed170589a44c8eda7af93de51c2642692015b57e77bde7d974d`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
