@@ -1,5 +1,5 @@
-SCRAPFINITY
-===========
+SCRAP LEGENDS
+=============
 
 MIT License
 
@@ -52,14 +52,15 @@ SOFTWARE.
 BUNDLED COMPONENT ATTRIBUTIONS
 ==============================
 
-SCRAPFINITY – GRAFIK-HERKUNFT
+SCRAP LEGENDS – GRAFIK-HERKUNFT
 
 Die Projektgrafiken und ursprünglichen SVG-Platzhalter werden unter der
 MIT-Projektlizenz angeboten, soweit Rechte daran bestehen. Siehe den ersten
 Abschnitt der gebündelten Lizenznotizen.
 
-Elf neue Originalbilder wurden mit dem eingebauten Bildwerkzeug anhand der
-vom Auftraggeber bereitgestellten visuellen Referenz erzeugt. Die tatsächlichen
+25 Originalbilder wurden mit dem eingebauten Bildwerkzeug für die vom
+Auftraggeber vorgegebene visuelle Richtung erzeugt, darunter zehn eigenständige
+Managerporträts. Die tatsächlichen
 Prompts und unveränderten Quellbilder werden im Quellprojekt archiviert.
 Die Referenz selbst wird nicht als Spielgrafik mitgeliefert.
 
