@@ -1,10 +1,7 @@
-> **Entwicklungsstand 0.4.9:** [Vorabversion mit neuem Ebenenmenü, freier
-> Punkteverteilung, vier Arbeitern und aktiven Materialaufträgen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.9-de).
-> Vollständig gemessen: **19,5 Kalendertage** bei 4 × 10 Minuten täglich,
-> zehn Ebenen vollständig auf 90, 40 Arbeitsplätze und zwölf verdiente Manager.
-> Google Play Protect sperrt auch diese APK nach dem empfohlenen Scan im
-> Android-14-Test („This app may be harmful“). Ursache ungeklärt, kein Schutz
-> umgangen, keine reguläre Installationsfreigabe. Download/QR bleiben bei 0.4.6.
+> **Die Testversion 0.4.10 bitte nicht installieren.** Google Play Protect hat
+> die APK im Android-14-Emulator nach dem Scan blockiert. Die Ursache ist offen.
+> [Stand der Prüfung und Änderungen in 0.4.10](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.10-de).
+> Die Ingame-Updateprüfung und der stabile QR-Code bleiben bei 0.4.6.
 
 # Scrap Legends · Android-Download
 
