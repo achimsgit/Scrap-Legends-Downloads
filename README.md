@@ -1,6 +1,6 @@
 # Scrap Legends · Android-Download
 
-Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.6-de**. Dieses Repository
+Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.7-de**. Dieses Repository
 enthält öffentliche Downloads, Versionsinformationen und Lizenzhinweise.
 
 Die untere Leiste zeigt fünf große, neu gezeichnete Icons. Das Erfolgsalbum
@@ -62,17 +62,20 @@ Arbeiter. Beim bloßen Aktualisieren bleibt der Spielstand erhalten.
 2. `Scrap-Legends.apk` herunterladen und die Installation aus diesem Browser erlauben.
 3. Die Installation bestätigen. Bei Folgeversionen dieselbe App aktualisieren;
    vorheriges Deinstallieren würde den lokalen Spielstand entfernen.
-4. Im Spiel über **Zahnrad → Konfiguration → Auf Updates prüfen** nachsehen.
+4. Im Spiel **Zahnrad → Auf Updates prüfen → Update direkt installieren** verwenden.
 
 Der QR-Code führt stets zur APK des neuesten stabilen Releases. Kein GitHub-Konto
 ist nötig. Die App prüft Updates ausschließlich nach Antippen über die öffentliche
 GitHub-API. Dabei erhält GitHub die üblichen Verbindungsdaten, keine Spielstände.
-Download und Installation erfolgen über Browser und Android. Das Spiel funktioniert offline.
+Die App lädt künftige Updates selbst, prüft Größe, SHA-256, Paket, höhere Version
+und APK-Signatur und öffnet den Android-Installationsdialog. Gegebenenfalls
+einmalig die Installation aus Scrap Legends erlauben. Der Spielstand wird
+vorher gesichert. Das Spiel funktioniert weiterhin offline.
 
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.6-de: `5886367244a125b5268bf83ddb73f4fc178db52724b94f0cf594909314325834`
+SHA-256 der APK 0.4.7-de: `ed225088f58cd2cb349501db6f25bc51296d69fe844bae0cdd3f6208d7203f66`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
