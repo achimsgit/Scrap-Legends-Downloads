@@ -1,6 +1,7 @@
 > **Entwicklungsstand 0.4.9:** [Vorabversion mit neuem Ebenenmenü, freier
 > Punkteverteilung, vier Arbeitern und aktiven Materialaufträgen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.9-de).
-> Höhere Ausbaupreise werden erneut vollständig auf rund zwanzig Tage geprüft.
+> Vollständig gemessen: **19,5 Kalendertage** bei 4 × 10 Minuten täglich,
+> zehn Ebenen vollständig auf 90, 40 Arbeitsplätze und zwölf verdiente Manager.
 > Google Play Protect sperrt auch diese APK nach dem empfohlenen Scan im
 > Android-14-Test („This app may be harmful“). Ursache ungeklärt, kein Schutz
 > umgangen, keine reguläre Installationsfreigabe. Download/QR bleiben bei 0.4.6.
