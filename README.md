@@ -27,7 +27,7 @@ Download und Installation erfolgen über Browser und Android. Das Spiel funktion
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.3.0-de: `326eead6c5e73489f23526ccd0d30795ecfd743aa6ae8b600735d3e0dbe47977`
+SHA-256 der APK 0.3.0-de: `7b08f11facddc7bad379d041d601ba5eeba123dde958e5a9a676e1aeddd1bf10`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
