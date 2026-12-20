@@ -1,12 +1,14 @@
 {
-  "version": "0.4.6-de",
-  "version_code": 11,
-  "tag": "v0.4.6-de",
+  "version": "0.4.10-de",
+  "version_code": 15,
+  "tag": "v0.4.10-de",
   "download_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest/download/Scrap-Legends.apk",
-  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.6-de",
-  "sha256": "5886367244a125b5268bf83ddb73f4fc178db52724b94f0cf594909314325834",
-  "size": 95827357,
+  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.10-de",
+  "sha256": "f21aab660ec3602999fa5cda0b5aeaf5ee1661556dce169d5e01e386017cd0c4",
+  "size": 92047294,
   "package": "org.scrapfinity.game",
   "signing": "development_debug",
-  "min_android_sdk": 21
+  "min_android_sdk": 21,
+  "android_installation": "blocked_by_play_protect",
+  "installation_warning": "Google Play Protect hat die APK im Android-14-Test blockiert. Die Ursache ist ungeklärt."
 }

@@ -1,12 +1,23 @@
-> **Die Testversion 0.4.10 bitte nicht installieren.** Google Play Protect hat
-> die APK im Android-14-Emulator nach dem Scan blockiert. Die Ursache ist offen.
-> [Stand der Prüfung und Änderungen in 0.4.10](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.10-de).
-> Die Ingame-Updateprüfung und der stabile QR-Code bleiben bei 0.4.6.
-
 # Scrap Legends · Android-Download
 
-Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.6-de**. Dieses Repository
-enthält öffentliche Downloads, Versionsinformationen und Lizenzhinweise.
+> **Google Play Protect hat die APK 0.4.10-de im Android-14-Emulator blockiert.**
+> Die Ursache ist ungeklärt. Bitte die APK vorerst nicht installieren und keine
+> Schutzmeldungen umgehen. [Testergebnis auf GitHub](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.10-de)
+
+GitHub führt **Scrap Legends 0.4.10-de** als „Latest“. Die Updateprüfung im
+Spiel und der öffentliche QR-Code verweisen damit auf dieselbe APK. Dieser
+Veröffentlichungsstatus bestätigt keine erfolgreiche Android-Installation.
+
+## Änderungen
+
+- Wähle einen von drei Aufträgen. Jede Lieferung bringt eine Schnellbaumarke.
+  Dazu gibt es den zehnfachen normalen Verkaufswert der gelieferten Teile.
+  In 10 % der Auswahlen bietet ein Auftrag anstelle von Gold eine Stunde
+  doppelte Verkaufserlöse.
+- Alle zwölf Verbesserungen je Stufe kosten Gold. Bereits gesammelte Punkte
+  aus Erfolgen und Quests bleiben für zukünftige Perks erhalten.
+- Auf Stufe 30, 60 und 90 erhältst du über Erfolge je einen zusätzlichen
+  Arbeiter. Die vier Plätze sind direkt im Ausbaumenü sichtbar.
 
 Die untere Leiste zeigt fünf große, neu gezeichnete Icons. Das Erfolgsalbum
 nutzt die volle Hochformatfläche mit rund 30 % größeren Schriften und Karten.
@@ -42,13 +53,10 @@ zählen nicht; die einzelnen Zähler werden lokal gespeichert.
 Der Pokal leuchtet für abholbereite Belohnungen. In den Ebenen steht zunächst
 nur die verbleibende Aktionszahl (60 → 0), danach nur das Managerporträt.
 
-Zehn Fahrrad-Ebenen bis Stufe 90 mit vier Teilverbesserungen je Stufe,
-30 zuweisbaren Arbeitern, kostenlosen Ziehungen, Fahrrad-Erfolgen und Quests.
+Zehn Fahrrad-Ebenen bis Stufe 90 mit je 360 Rängen für Abbau, Ausbeute und
+Laufgeschwindigkeit. Das lokale Lager ist separat und unbegrenzt ausbaubar.
 Offline-Fortschritt wirkt zu 20 %, maximal 20 Stunden je Abwesenheit.
-Lange Displays zeigen mehr vom scrollbaren Hof. Im regulären Test mit vier
-Sitzungen à zehn Minuten täglich dauerte der Vollausbau 19,00 Kalendertage.
-Die mögliche Gesamtproduktion endet bei rund 813 $/s. Frühere Scrapfinity-Spielstände
-werden automatisch übernommen; die App aktualisieren und vorher nicht deinstallieren.
+Die Kampagnendauer mit den neuen Goldpreisen ist noch offen.
 
 **[Aktuelle APK herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest/download/Scrap-Legends.apk)** · [Release mit Versionshinweisen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest)
 
@@ -61,23 +69,17 @@ und **Ja, alles löschen und neu starten** bestätigen. Das setzt sämtliche
 Fortschritte und Optionen zurück: 0 $, eine offene Ebene auf Stufe 1 und ein
 Arbeiter. Beim bloßen Aktualisieren bleibt der Spielstand erhalten.
 
-## Installation und Updates
+## Updateprüfung
 
-1. Link auf dem Android-Gerät öffnen oder den QR-Code scannen.
-2. `Scrap-Legends.apk` herunterladen und die Installation aus diesem Browser erlauben.
-3. Die Installation bestätigen. Bei Folgeversionen dieselbe App aktualisieren;
-   vorheriges Deinstallieren würde den lokalen Spielstand entfernen.
-4. Im Spiel über **Zahnrad → Konfiguration → Auf Updates prüfen** nachsehen.
-
-Der QR-Code führt stets zur APK des neuesten stabilen Releases. Kein GitHub-Konto
-ist nötig. Die App prüft Updates ausschließlich nach Antippen über die öffentliche
-GitHub-API. Dabei erhält GitHub die üblichen Verbindungsdaten, keine Spielstände.
-Download und Installation erfolgen über Browser und Android. Das Spiel funktioniert offline.
+Über **Zahnrad → Konfiguration → Auf Updates prüfen** fragt das Spiel die
+öffentliche GitHub-API ab. Ein GitHub-Konto ist nicht nötig. Das Spiel überträgt
+keine Spielstände und funktioniert offline. Die bisherige App nicht deinstallieren,
+da dabei der lokale Spielstand verloren geht.
 
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.6-de: `5886367244a125b5268bf83ddb73f4fc178db52724b94f0cf594909314325834`
+SHA-256 der APK 0.4.10-de: `f21aab660ec3602999fa5cda0b5aeaf5ee1661556dce169d5e01e386017cd0c4`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
