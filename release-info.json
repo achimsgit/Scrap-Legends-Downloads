@@ -1,11 +1,11 @@
 {
-  "version": "0.4.4-de",
-  "version_code": 9,
-  "tag": "v0.4.4-de",
+  "version": "0.4.5-de",
+  "version_code": 10,
+  "tag": "v0.4.5-de",
   "download_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest/download/Scrap-Legends.apk",
-  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.4-de",
-  "sha256": "a964fa51c8cc6d79d0a5caf28016c9d36313a4b26e156974ffc0081b39fa45bc",
-  "size": 95819084,
+  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.5-de",
+  "sha256": "462de8b8e766e4b511f6238bf2f5426aea8eecd1c500553a1be355203cec025b",
+  "size": 95827357,
   "package": "org.scrapfinity.game",
   "signing": "development_debug",
   "min_android_sdk": 21

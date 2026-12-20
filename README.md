@@ -1,6 +1,6 @@
 # Scrap Legends · Android-Download
 
-Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.4-de**. Dieses Repository
+Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.5-de**. Dieses Repository
 enthält öffentliche Downloads, Versionsinformationen und Lizenzhinweise.
 
 Die untere Leiste zeigt fünf große, neu gezeichnete Icons. Das Erfolgsalbum
@@ -8,6 +8,17 @@ bietet **Erfolge / Quests / Erhalten**, Kategorie-Filter, echte Fortschrittsbalk
 Belohnungsbilder und Einzel- oder Sammelabholung. Forschung und Weltkarte lassen
 sich als ausdrücklich gekennzeichnete **Konzeptvorschauen** öffnen; sie erzeugen
 keine neuen Wirtschaftsboni, Währungen oder Hof-Freischaltungen.
+
+Der Hofname steht jetzt im Verkauf; die separate Pfeilzeile entfällt.
+**Aufzug → Ausbauen** bietet Traglast und Tempo. **Verkauf → Ausbauen** bietet
+Kundenanzahl (je Rang ×2) und Menge je Kunde. Die Ränge sind unabhängig und
+haben keine zentrale Stufe-90-Sperre. Die Fenster öffnen auch bei 0 $.
+Bereits gekaufter zentraler Ausbau bleibt beim Update erhalten.
+
+Unter **Weltkarte → Umwelt-Einsätze** ist ein Konzept für siebentägige kleine
+Recyclinghöfe mit zehn Etappen und dauerhaften Umweltmarken erreichbar.
+Themen: Oceanliner/Hafen, Elektronik-Kooperative in Indien, Flussufer, Netze und
+Solarmodule. Noch keine laufenden Events und keine bereits aktiven Eventboni.
 
 Kompakte Werkstattzeilen mit Metallrahmen, warmem Licht, je einem roten Lager und
 separaten Materialsymbolen. Der lange Lagerweg bleibt erhalten; Arbeiter laufen
@@ -27,7 +38,7 @@ Zehn Fahrrad-Ebenen bis Stufe 90 mit vier Teilverbesserungen je Stufe,
 30 zuweisbaren Arbeitern, kostenlosen Ziehungen, Fahrrad-Erfolgen und Quests.
 Offline-Fortschritt wirkt zu 20 %, maximal 20 Stunden je Abwesenheit.
 Lange Displays zeigen mehr vom scrollbaren Hof. Im regulären Test mit vier
-Sitzungen à zehn Minuten täglich dauerte der Vollausbau 20,00 Kalendertage.
+Sitzungen à zehn Minuten täglich dauerte der Vollausbau 19,00 Kalendertage.
 Die mögliche Gesamtproduktion endet bei rund 813 $/s. Frühere Scrapfinity-Spielstände
 werden automatisch übernommen; die App aktualisieren und vorher nicht deinstallieren.
 
@@ -58,7 +69,7 @@ Download und Installation erfolgen über Browser und Android. Das Spiel funktion
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.4-de: `a964fa51c8cc6d79d0a5caf28016c9d36313a4b26e156974ffc0081b39fa45bc`
+SHA-256 der APK 0.4.5-de: `462de8b8e766e4b511f6238bf2f5426aea8eecd1c500553a1be355203cec025b`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
