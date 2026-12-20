@@ -1,6 +1,6 @@
 # Scrap Legends · Android-Download
 
-Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.0-de**. Dieses Repository
+Deutscher Offline-Recycling-Tycoon **Scrap Legends 0.4.1-de**. Dieses Repository
 enthält öffentliche Downloads, Versionsinformationen und Lizenzhinweise.
 
 Zehn Fahrrad-Ebenen bis Stufe 90 mit vier Teilverbesserungen je Stufe,
@@ -14,6 +14,13 @@ werden automatisch übernommen; die App aktualisieren und vorher nicht deinstall
 **[Aktuelle APK herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest/download/Scrap-Legends.apk)** · [Release mit Versionshinweisen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest)
 
 ![QR-Code zum aktuellen APK-Download](download-qr.png)
+
+## Komplett neu beginnen
+
+Im Spiel **Zahnrad → Konfiguration → Spielstand komplett zurücksetzen** wählen
+und **Ja, alles löschen und neu starten** bestätigen. Das setzt sämtliche
+Fortschritte und Optionen zurück: 125 $, eine offene Ebene auf Stufe 1 und ein
+Arbeiter. Beim bloßen Aktualisieren bleibt der Spielstand erhalten.
 
 ## Installation und Updates
 
@@ -31,7 +38,7 @@ Download und Installation erfolgen über Browser und Android. Das Spiel funktion
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.0-de: `53446a09b3501ed170589a44c8eda7af93de51c2642692015b57e77bde7d974d`
+SHA-256 der APK 0.4.1-de: `160201d5b1de455e71caad6e2056779a8244683e590a50bd4d683c444c7c5f00`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
