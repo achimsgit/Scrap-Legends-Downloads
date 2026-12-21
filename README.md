@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.18-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.19-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.19
+
+- Bei „Küste klar!“ geht Mias Geschichte mit jeder neuen Ebene weiter. Auf Stufe 2 befreit ihr eine kleine Schildkröte aus einem Geisternetz. Auf Stufe 4 entdeckt Mia am alten Steg eine Spur ihres Segelboots.
+- Nach acht Sekunden geht es automatisch im Küstenhof weiter. Ihr könnt zum Lesen pausieren oder direkt zurückkehren. Bei reduzierter Bewegung bestimmt ihr das Tempo selbst.
+- Über „Pause → Geschichte“ könnt ihr alle bereits erreichten Szenen ansehen, auch mit einem laufenden Spielstand.
 
 ## Neu in 0.4.18
 
@@ -126,7 +132,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.18-de: `9981060060a15bd30427c32ed6d5284855337322c74248ff5ad1542fb50370da`
+SHA-256 der APK 0.4.19-de: `51d817d3c4688ec90a476d326d41482bb561bddc128c66f2761646dcc26e4a51`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
