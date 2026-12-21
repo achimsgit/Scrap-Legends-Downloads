@@ -1,8 +1,13 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.25-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.26-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.26
+
+- Für den Motorradhof brauchst du alle zehn Fahrrad-Ebenen auf mindestens Stufe 30, fünf Ebenenmanager und 20 erfüllte Lieferaufträge vom Klemmbrett des Fahrradhofs. Auf der Weltkarte siehst du deinen Fortschritt.
+- Der Kauf kostet einmalig 500.000 Gold aus der Fahrradkasse. Bereits gekaufte Höfe und abgeschlossene Lieferungen bleiben erhalten. Ausgegebene Schnellbaumarken verringern den Zähler nicht.
 
 ## Neu in 0.4.25
 
@@ -17,7 +22,7 @@ Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv la
 
 ## Neu in 0.4.23
 
-- Über die Weltkarte könnt ihr den Motorradhof kaufen. Dafür braucht ihr fünf offene Fahrrad-Ebenen, drei davon auf Stufe 30, fünf Ebenenmanager und 2.500 Gold aus der Fahrradkasse.
+- Der Motorradhof wurde auf der Weltkarte eingeführt. Für den Kauf gelten seit 0.4.26 die oben genannten Bedingungen.
 - Zehn neue Ebenen vom Mofa bis zur Rennmaschine, mit eigenen Arbeitern, Managern, Aufträgen und Erfolgen. Motorräder bringen 15 % mehr Erlös. Der Ausbau kostet 25 % mehr.
 - Beide Höfe laufen parallel. Die Kassen bleiben getrennt. Für die Holding zählen alle Verkäufe und Goldprämien beider Höfe. Ausgaben verringern den erreichten Umsatz nicht.
 - Das Werkstattbüro erfordert 20 Ebenen auf mindestens Stufe 60, alle 24 Basismanager, 1.400 Stufen insgesamt und 10 Millionen Gold Gesamtumsatz. Bereits erreichte Holding-Stufen bleiben erhalten.
@@ -169,7 +174,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.25-de: `2a0c6959ee752ad516121177c8a625a6bca46714d5a7444e69d97b53b3eb2f5d`
+SHA-256 der APK 0.4.26-de: `c74ae6730ba7a2e2bdf0b2d6ca63b03a02f2987a0e8b99770b64d4c274625b08`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
