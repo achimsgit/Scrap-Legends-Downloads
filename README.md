@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.15-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.16-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.16
+
+- Der Küstenhof zeigt das Hafenpanorama mit Boot und Leuchtturm. Oben siehst du die verbleibende Zeit, unter dem Bild dein Guthaben und die aktive Spielzeit.
+- Der Fortschrittsbalken zeigt alle sechs Prämien. Grün abgehakte Ziele sind ausgezahlt, Gold markiert die nächste Prämie. Der Balken berücksichtigt den gesamten Umsatz, auch wenn du Hafentaler ausgibst.
+- Tippe auf den Balken, um die noch fehlenden Hafentaler und die Bedingungen für den Personalwurf zu sehen. Laufende Einsätze behalten ihre bisherigen Ziele und Prämien.
 
 ## Neu in 0.4.15
 
@@ -108,7 +114,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.15-de: `5179fc5bd45cf32552c3fedb6ac7f8f60cd33c45431843a186eeceba2108546f`
+SHA-256 der APK 0.4.16-de: `2df00aaab05862ef3c45020bca210aadb0420f4249acd5c6e719440e873ff584`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
