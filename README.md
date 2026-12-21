@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.21-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.22-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.22
+
+- In Wochen-Challenges zählen nur die Verbesserungen aus dem laufenden Einsatz. Globale Boni von CEO, Co-CEO, Verwaltung und Forschung sowie Rabatte und Doppelverdienst aus dem Haupthof bleiben außen vor.
+- In der Auswahl und auf der Einsatzseite seht ihr die Regel „Ohne globale Boni“. Die lokale Ebenenentwicklung mit zwei Prozentpunkten pro Aufstieg und die Meilensteine bleiben erhalten.
+- Für die letzte Prämie braucht ihr weiterhin 360.000 Hafentaler Umsatz und zwölf aktive Stunden.
 
 ## Neu in 0.4.21
 
@@ -145,7 +151,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.21-de: `4a0ff9994b2d15fddf8f29a6a1c421692a7894c35fddfc4f6cfc83dddf468f87`
+SHA-256 der APK 0.4.22-de: `92af6679a05884ef08ffd3ef4c28bff947ed96cb75ba495fa764bb9031f4e9d8`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
