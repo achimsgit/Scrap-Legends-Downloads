@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.26-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.27-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.27
+
+- Nach der letzten Stufe jeder Wochen-Challenge erscheint ein Glückwunsch mit Pokal, Konfetti und einem kleinen Feuerwerk. Mias Segelboot und Noras Leuchtturm stehen im Mittelpunkt der beiden Geschichten.
+- Die Abschlussseite zeigt alle verdienten Umweltmarken und den Personalwurf des Einsatzes. „Zu den Prämien“ öffnet die Details. Das Häuschen führt zum aktuellen Hof.
+- Bei reduzierter Bewegung steht das Abschlussbild sofort still. Die vollständige Geschichte bleibt abrufbar.
 
 ## Neu in 0.4.26
 
@@ -174,7 +180,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.26-de: `c74ae6730ba7a2e2bdf0b2d6ca63b03a02f2987a0e8b99770b64d4c274625b08`
+SHA-256 der APK 0.4.27-de: `49b8cb8a5c7df0b14b4848d7e9104150260e6cf03855c69f8e048f7c93a1ca71`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
