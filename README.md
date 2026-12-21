@@ -1,8 +1,15 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.22-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.23-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.23
+
+- Über die Weltkarte könnt ihr den Motorradhof kaufen. Dafür braucht ihr fünf offene Fahrrad-Ebenen, drei davon auf Stufe 30, fünf Ebenenmanager und 2.500 Gold aus der Fahrradkasse.
+- Zehn neue Ebenen vom Mofa bis zur Rennmaschine, mit eigenen Arbeitern, Managern, Aufträgen und Erfolgen. Motorräder bringen 15 % mehr Erlös. Der Ausbau kostet 25 % mehr.
+- Beide Höfe laufen parallel. Die Kassen bleiben getrennt. Für die Holding zählen alle Verkäufe und Goldprämien beider Höfe. Ausgaben verringern den erreichten Umsatz nicht.
+- Das Werkstattbüro erfordert 20 Ebenen auf mindestens Stufe 60, alle 24 Basismanager, 1.400 Stufen insgesamt und 10 Millionen Gold Gesamtumsatz. Bereits erreichte Holding-Stufen bleiben erhalten.
 
 ## Neu in 0.4.22
 
@@ -151,7 +158,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.22-de: `92af6679a05884ef08ffd3ef4c28bff947ed96cb75ba495fa764bb9031f4e9d8`
+SHA-256 der APK 0.4.23-de: `fce604f1c7096a84996c93493798a66803367025caf3f3600e941ef2cc8765a8`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
