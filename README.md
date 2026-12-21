@@ -1,8 +1,15 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.28-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.29-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.29
+
+- Alle zehn Ebenenmanager im Fahrrad-Recyclinghof haben eine eigene Meisterfähigkeit. Tippe auf das vertraute Porträt, um ihre Wirkung zu sehen. Bereits gekaufte Meisterfähigkeiten wechseln automatisch und kostenlos.
+- Ben findet Auftragsteile, Lina verkürzt die Wartezeit und Otto stellt eine Reservekiste bereit. Ada zerlegt jedes fünfte BMX schneller und Felix startet bei passenden Aufträgen mit einem Sprint.
+- Mira verzurrt Pakete im Aufzug, Hugo repariert Batterien und Nora tauscht einmal pro Runde die Materialien am Klemmbrett aus. Emil beschleunigt sein Team und Zoe gewinnt mehr Material aus Carbonrädern.
+- Im Hof und auf dem Klemmbrett siehst du die Zähler und laufenden Effekte. Motorradhof und Challenges bleiben unverändert.
 
 ## Neu in 0.4.28
 
@@ -187,7 +194,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.28-de: `1593d5eae0574f87f8791643823d24d7ab50ccbc93a0684dffce6f40381546cf`
+SHA-256 der APK 0.4.29-de: `a171a2ba02d1c1fbaa1525b71a41c940c29e47bd392e081203fd145759a947ea`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
