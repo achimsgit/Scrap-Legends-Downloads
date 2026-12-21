@@ -1,8 +1,15 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.19-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.20-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.20
+
+- Jede Woche wählt ihr einen Einsatz. In der Hütte warten „Küste klar!“ mit Mia und „Leuchtfeuer“ mit Nora. Ihr könnt euch vor dem Start beide Geschichten ansehen.
+- Unter Ziele → Challenges findet ihr Prämien für Stufen, erste Abschlüsse und volle Monate. Tippt auf Marke oder Würfel, um Verwendung und Vorrat zu sehen.
+- Die CEO-Wahl ist dauerhaft. Bestehende Spielstände behalten die zuletzt gewählte Person. Der automatische zweite Bonus ab Fahrrad-Ebene 3 entfällt. Ab Holding-Stufe 3 könnt ihr den Co-CEO kostenlos erforschen und mit einem Regionalwürfel gewinnen.
+- In der Hütte haben Lena und Ben je 50 % Chance. Für spätere Teams bleiben die Würfe der Stufen 2 und 3 reserviert.
 
 ## Neu in 0.4.19
 
@@ -132,7 +139,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.19-de: `51d817d3c4688ec90a476d326d41482bb561bddc128c66f2761646dcc26e4a51`
+SHA-256 der APK 0.4.20-de: `de0fdb426598b6e279bc1d3860905e9ce9eb49b20981ab97ee5153eadda754b4`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
