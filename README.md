@@ -1,8 +1,15 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.13-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.14-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.14
+
+- Der goldene Koffer unten in der Mitte öffnet **TYCOON**. In der Hütte entscheidest du, wer den Hof führt.
+- Hanna gewinnt 4 % mehr Material. Bei Viktor zerlegt das Team 4 % schneller und läuft 4 % schneller.
+- Ab der dritten freigeschalteten Fahrrad-Ebene wirken nach der CEO-Wahl beide Vorteile. Du kannst jederzeit kostenlos wechseln.
+- Hauptspiel und Testhof speichern die Wahl getrennt. Auch mit einem älteren Spielstand kannst du frei wählen.
 
 ## Neu in 0.4.13
 
@@ -94,7 +101,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.13-de: `b4fec818a946b03a66c1255c0fa866ce6039446d4732ec440df4cb065680a4ee`
+SHA-256 der APK 0.4.14-de: `9827d1fb3af3ecf1f2fafd05e4361a6d2988c1a06758c8f8095ce568902a9595`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
