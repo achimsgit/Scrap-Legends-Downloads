@@ -1,12 +1,13 @@
 # Scrap Legends · Android-Download
 
-> **Google Play Protect hat die APK 0.4.10-de im Android-14-Emulator blockiert.**
-> Die Ursache ist ungeklärt. Bitte die APK vorerst nicht installieren und keine
-> Schutzmeldungen umgehen. [Testergebnis auf GitHub](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.10-de)
+**Scrap Legends 0.4.11-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+unter Android 14 bestanden. Android hat die APK regulär installiert und das
+Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
-GitHub führt **Scrap Legends 0.4.10-de** als „Latest“. Die Updateprüfung im
-Spiel und der öffentliche QR-Code verweisen damit auf dieselbe APK. Dieser
-Veröffentlichungsstatus bestätigt keine erfolgreiche Android-Installation.
+Der eigene APK-Installer entfällt. Unter **Zahnrad → Auf Updates prüfen** kannst
+du weiterhin die aktuelle Version abfragen. Bei einem neuen stabilen Update
+öffnet **Update auf GitHub ansehen** die Versionsseite im Browser. Die App
+benötigt nur noch Internetzugriff. Paketkennung und Signatur bleiben erhalten.
 
 ## Änderungen
 
@@ -79,7 +80,7 @@ da dabei der lokale Spielstand verloren geht.
 Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.10-de: `f21aab660ec3602999fa5cda0b5aeaf5ee1661556dce169d5e01e386017cd0c4`
+SHA-256 der APK 0.4.11-de: `a01caa3c3dfc0a9339fcc61989fa598fe53cbbaa2f9e537ddf7bc79ed0557f06`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.

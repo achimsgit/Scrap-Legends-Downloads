@@ -1,14 +1,15 @@
 {
-  "version": "0.4.10-de",
-  "version_code": 15,
-  "tag": "v0.4.10-de",
+  "version": "0.4.11-de",
+  "version_code": 16,
+  "tag": "v0.4.11-de",
   "download_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest/download/Scrap-Legends.apk",
-  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.10-de",
-  "sha256": "f21aab660ec3602999fa5cda0b5aeaf5ee1661556dce169d5e01e386017cd0c4",
-  "size": 92047294,
+  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.11-de",
+  "sha256": "a01caa3c3dfc0a9339fcc61989fa598fe53cbbaa2f9e537ddf7bc79ed0557f06",
+  "size": 95873493,
   "package": "org.scrapfinity.game",
   "signing": "development_debug",
   "min_android_sdk": 21,
-  "android_installation": "blocked_by_play_protect",
-  "installation_warning": "Google Play Protect hat die APK im Android-14-Test blockiert. Die Ursache ist ungeklärt."
+  "android_installation": "installed_and_launched",
+  "play_protect": "This app looks safe",
+  "test_device": "Pixel 7 emulator Android 14"
 }
