@@ -1,8 +1,15 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.27-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.28-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.28
+
+- Neben dem Gold siehst du die Perk-Punkte deines Hofs. Tippe auf die Punkte oder auf ein Managerporträt, um das Team zu entwickeln.
+- Jeder Manager hat drei Fähigkeiten mit fünf Rängen und eine Meisterfähigkeit. Die Rahmen zeigen sechs Karrierestufen vom Basismanager bis zur Legende mit animierten Sternen. Ein roter Punkt zeigt verfügbare Verbesserungen.
+- Auf jeder Ebene gilt der Rang der gleichen Fähigkeit auf der Ebene darüber als Grenze. Über den Namen springst du direkt dorthin. Aufzug und Verkauf entwickeln sich unabhängig.
+- Punkte kannst du kostenlos zurückholen, solange keine andere Ebene auf den Rang angewiesen ist und die Lager groß genug bleiben. Challenges bleiben unabhängig.
 
 ## Neu in 0.4.27
 
@@ -180,7 +187,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.27-de: `49b8cb8a5c7df0b14b4848d7e9104150260e6cf03855c69f8e048f7c93a1ca71`
+SHA-256 der APK 0.4.28-de: `1593d5eae0574f87f8791643823d24d7ab50ccbc93a0684dffce6f40381546cf`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
