@@ -1,8 +1,13 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.24-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.25-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.25
+
+- Vor der Verkaufshalle steht am Fahrradhof ein Stadtrad und am Motorradhof eine Rennmaschine.
+- Wische auf dem Hof nach links zum nächsten freigeschalteten Betrieb und nach rechts zurück. Der Wechsel löst keinen Kauf aus. Die Weltkarte bleibt für Grundstückskäufe verfügbar.
 
 ## Neu in 0.4.24
 
@@ -164,7 +169,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.24-de: `7af2f533a6bf564e338d68fb4217276e0ddc8d989f11d6f1efdddce5d2732c00`
+SHA-256 der APK 0.4.25-de: `2a0c6959ee752ad516121177c8a625a6bca46714d5a7444e69d97b53b3eb2f5d`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
