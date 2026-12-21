@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.20-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.21-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.21
+
+- Jeder Ebenenaufstieg verbessert Abbau, Ausbeute, Lauftempo und lokales Lager um zwei Prozentpunkte. Auf Stufe 2 sind es +2 %, auf Stufe 3 +4 % und auf Stufe 90 +178 %. Der Bonus gilt auch für bisherige Aufstiege und in den Challenges.
+- Im Ausbaumenü seht ihr den aktuellen und den nächsten Gesamtbonus. Die Meilensteine auf Stufe 30, 60 und 90 bleiben erhalten.
+- Auf den Fahrrad-Ebenen 7 bis 10 sinkt der Verkaufspreis pro Paket um 15 %. Der voll ausgebaute Hof kommt damit vor weiteren Boni auf rund 1.970 Gold pro Sekunde.
 
 ## Neu in 0.4.20
 
@@ -139,7 +145,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.20-de: `de0fdb426598b6e279bc1d3860905e9ce9eb49b20981ab97ee5153eadda754b4`
+SHA-256 der APK 0.4.21-de: `4a0ff9994b2d15fddf8f29a6a1c421692a7894c35fddfc4f6cfc83dddf468f87`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
