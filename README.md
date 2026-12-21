@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.23-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.24-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.24
+
+- Die Zielflagge links neben TYCOON öffnet den laufenden Einsatz direkt. Ein grüner Punkt zeigt eine aktive Challenge an. Vor dem Start öffnet die Flagge die Wochenauswahl.
+- Die Ebenen der Wochen-Challenges zeigen den möglichen Erlös in Talern pro Sekunde. Zuvor stand dort die Paketmenge. Bei gleichem Ausbau bringt Ebene 2 bereits 50 % mehr als Ebene 1.
+- Im Ausbau seht ihr zusätzlich den Preis je Paket. Die Berechnung berücksichtigt zeitversetzt arbeitende Teams. Verkaufspreise und Prämienziele bleiben unverändert.
 
 ## Neu in 0.4.23
 
@@ -158,7 +164,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.23-de: `fce604f1c7096a84996c93493798a66803367025caf3f3600e941ef2cc8765a8`
+SHA-256 der APK 0.4.24-de: `7af2f533a6bf564e338d68fb4217276e0ddc8d989f11d6f1efdddce5d2732c00`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.

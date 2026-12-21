@@ -1,15 +1,15 @@
 {
-  "version": "0.4.23-de",
-  "version_code": 28,
-  "tag": "v0.4.23-de",
+  "version": "0.4.24-de",
+  "version_code": 29,
+  "tag": "v0.4.24-de",
   "download_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/latest/download/Scrap-Legends.apk",
-  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.23-de",
-  "sha256": "fce604f1c7096a84996c93493798a66803367025caf3f3600e941ef2cc8765a8",
-  "size": 128513313,
+  "release_url": "https://github.com/achimsgit/Scrap-Legends-Downloads/releases/tag/v0.4.24-de",
+  "sha256": "7af2f533a6bf564e338d68fb4217276e0ddc8d989f11d6f1efdddce5d2732c00",
+  "size": 128534022,
   "package": "org.scrapfinity.game",
   "signing": "development_debug",
   "min_android_sdk": 21,
-  "android_installation": "updated_from_0.4.22_and_launched",
+  "android_installation": "installed_and_launched",
   "play_protect": "VerifyApps ALLOW",
   "test_device": "Pixel 7 emulator Android 14"
 }
