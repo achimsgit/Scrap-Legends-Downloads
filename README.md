@@ -1,15 +1,19 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.11-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.12-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
-Der eigene APK-Installer entfällt. Unter **Zahnrad → Auf Updates prüfen** kannst
-du weiterhin die aktuelle Version abfragen. Bei einem neuen stabilen Update
-öffnet **Update auf GitHub ansehen** die Versionsseite im Browser. Die App
-benötigt nur noch Internetzugriff. Paketkennung und Signatur bleiben erhalten.
+## Neu in 0.4.12
 
-## Änderungen
+- Das Zahnrad öffnet **Spiel**, **Infos**, **Hilfe** und **Developer**.
+- Das Häuschen rechts oben führt direkt zum aktuellen Hof. Android-Zurück
+  geht in Untermenüs einen Schritt zurück.
+- Im Testhof kannst du mit Gold, Tempo, Ebenen und Personal experimentieren.
+  Sein Spielstand bleibt getrennt. Beim normalen Start öffnet sich das Hauptspiel.
+- Unter **Infos** findest du die manuelle Updateprüfung und die Lizenzen.
+
+## Weitere Spielfunktionen
 
 - Wähle einen von drei Aufträgen. Jede Lieferung bringt eine Schnellbaumarke.
   Dazu gibt es den zehnfachen normalen Verkaufswert der gelieferten Teile.
@@ -65,22 +69,21 @@ Die Kampagnendauer mit den neuen Goldpreisen ist noch offen.
 
 ## Komplett neu beginnen
 
-Im Spiel **Zahnrad → Konfiguration → Spielstand komplett zurücksetzen** wählen
-und **Ja, alles löschen und neu starten** bestätigen. Das setzt sämtliche
-Fortschritte und Optionen zurück: 0 $, eine offene Ebene auf Stufe 1 und ein
-Arbeiter. Beim bloßen Aktualisieren bleibt der Spielstand erhalten.
+Unter **Zahnrad → Spiel → Spielstand zurücksetzen** kannst du den
+Hauptspielstand nach Bestätigung löschen. Im Testhof gilt das Zurücksetzen nur
+für den Testspielstand. Beim regulären Aktualisieren bleiben die Spielstände erhalten.
 
 ## Updateprüfung
 
-Über **Zahnrad → Konfiguration → Auf Updates prüfen** fragt das Spiel die
+Über **Zahnrad → Infos → Auf Updates prüfen** fragt das Spiel die
 öffentliche GitHub-API ab. Ein GitHub-Konto ist nicht nötig. Das Spiel überträgt
 keine Spielstände und funktioniert offline. Die bisherige App nicht deinstallieren,
 da dabei der lokale Spielstand verloren geht.
 
-Dies ist eine **debug-signierte Testversion**, Android 5.0+ (ARMv7, ARM64, x86_64).
+Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.11-de: `a01caa3c3dfc0a9339fcc61989fa598fe53cbbaa2f9e537ddf7bc79ed0557f06`
+SHA-256 der APK 0.4.12-de: `7431545816a73d8b4d0477c3a00e7a66926f05c7ec00267e4ae9bbba865f27df`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
