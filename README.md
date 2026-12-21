@@ -1,10 +1,21 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.12-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.13-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
-## Neu in 0.4.12
+## Neu in 0.4.13
+
+- **+1 halten** kauft sofort einen Rang. Nach 0,6 Sekunden folgt der nächste,
+  danach alle 0,35 Sekunden ein weiterer. Loslassen oder Wegziehen stoppt den Kauf.
+- **Max** zeigt Anzahl und Gesamtpreis der bezahlbaren Ränge. Du kannst damit
+  gezielt Abbau, Materialausbeute oder Laufgeschwindigkeit verbessern.
+- Bei 12/12 bleiben beide Kaufarten stehen. Den Stufenaufstieg löst du selbst
+  aus. Das Limit von 360 Rängen pro Eigenschaft bleibt bestehen.
+- Bei Lager, Aufzug und Verkauf kannst du ebenfalls **+1** gedrückt halten.
+  Diese Ausbauten haben keine Stufengrenze.
+
+## Konfiguration und Testhof
 
 - Das Zahnrad öffnet **Spiel**, **Infos**, **Hilfe** und **Developer**.
 - Das Häuschen rechts oben führt direkt zum aktuellen Hof. Android-Zurück
@@ -83,7 +94,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.12-de: `7431545816a73d8b4d0477c3a00e7a66926f05c7ec00267e4ae9bbba865f27df`
+SHA-256 der APK 0.4.13-de: `b4fec818a946b03a66c1255c0fa866ce6039446d4732ec440df4cb065680a4ee`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
