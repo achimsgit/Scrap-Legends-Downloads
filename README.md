@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.16-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.17-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.17
+
+- Abbau und Aufzug arbeiten offline mit vollem Tempo bis zu 20 Stunden. Das Idle-Lager fasst das Zehnfache des größten geöffneten Ebenenlagers. Zu Beginn sind das 80 Pakete.
+- Erst nach der Rückkehr wird verkauft. Der Aufzug wartet, bis das Idle-Lager und danach das Verkaufslager leer sind. Ohne Verkaufsmanager auf „Verkaufen“ tippen.
+- Küste klar! hat zwei Stufen pro Ebene. Geisternetze öffnen automatisch auf Stufe 2, Altmetall auf Stufe 4. Die roten Lager zeigen den echten Bestand. Bereits geöffnete Ebenen bleiben erhalten.
 
 ## Neu in 0.4.16
 
@@ -114,7 +120,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.16-de: `2df00aaab05862ef3c45020bca210aadb0420f4249acd5c6e719440e873ff584`
+SHA-256 der APK 0.4.17-de: `329b96de3ce4375357a13a374273c43f5b11bdc5524467aab5f33b8d15d91eb5`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
