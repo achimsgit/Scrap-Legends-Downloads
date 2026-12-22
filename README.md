@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.30-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.31-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.31
+
+- In allen Wochen-Challenges kannst du jede offene Ebene einzeln boosten. Ein Tipp auf den goldenen Blitz verdoppelt Abbau- und Lauftempo für eine Minute. Ohne Manager startet der Tipp gleich einen Arbeitsgang.
+- Ab dem Start ist der nächste Boost auf Ebene 1 nach 3 Minuten, auf Ebene 2 nach 4 Minuten und auf Ebene 3 nach 5 Minuten bereit. Die Boosts dürfen gleichzeitig laufen.
+- Türkis zeigt die aktive Zeit, Grau die Wartezeit. Beide Timer zählen nur beim aktiven Spielen der Challenge und bleiben beim Speichern erhalten. Die Frist der Challenge läuft wie bisher weiter.
 
 ## Neu in 0.4.30
 
@@ -199,7 +205,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.30-de: `2156f85bc9150759a8fe4039a5ab42a704ae2b6edad0dc5e5ff1a5bef2116c6b`
+SHA-256 der APK 0.4.31-de: `2e208b0e8639fd4c984b2adad8a66519a586697d49431e22752ccff53e0359ba`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
