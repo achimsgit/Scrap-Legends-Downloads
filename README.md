@@ -1,8 +1,15 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.31-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.32-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.32
+
+- Unter **Zahnrad → Spiel → Spielstände & Sicherungen** zeigt der Verlauf bis zu zehn Sicherungen je Profil mit Version, Zeitpunkt, Größe und Fortschritt. Der Stand vor dem letzten Versionswechsel bleibt zusätzlich gesichert. Ältere Dateien enthalten noch keine App-Version.
+- Wenn der Ladevorgang scheitert, sucht das Spiel nach einer gültigen Sicherung. Sind alle Kopien unlesbar, wird das Speichern gesperrt. Alle Sicherungen bleiben lokal. Bitte die App beim Aktualisieren installiert lassen.
+- Wer nach dem Update einen leeren Althof vorfindet, kann unter **Spiel → Ersatzstand für leeren Hof** eine Nachbildung bestätigen. Sie enthält zehn Fahrrad-Ebenen und „Küste klar!“ auf Stufe 4. Prüfe zuerst die echten Sicherungen.
+- Neue Einsätze bei „Leuchtfeuer“ gibt es ab Holding-Stufe 2. Bereits laufende Einsätze bleiben erhalten.
 
 ## Neu in 0.4.31
 
@@ -205,7 +212,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.31-de: `2e208b0e8639fd4c984b2adad8a66519a586697d49431e22752ccff53e0359ba`
+SHA-256 der APK 0.4.32-de: `b543b2192dca06245efaab8d5fb6f309c561656717ac7225bfa8c68e85415d7c`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
