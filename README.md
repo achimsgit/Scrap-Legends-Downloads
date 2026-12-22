@@ -1,8 +1,15 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.33-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.34-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.34
+
+- Ab Holding-Stufe 2 eröffnest du den Elektronikhof kostenlos. Zehn neue Ebenen, zwölf eigene Manager und eine getrennte Kasse kommen dazu.
+- Im Werkstattbüro kannst du Juna und Sami ziehen und ihre sechs Fähigkeiten erforschen. Hütte und Werkstatt haben eigene Würfel und Shards.
+- „Funk fürs Tal“ und „Licht am Fluss“ laufen je vier Tage. Acht Stufen bringen insgesamt 24 Umweltmarken und einen Werkstattwurf. Neue Ebenen öffnen auf Stufe 2, 4 und 6.
+- Der separate Testhof behält sein Tempo beim Wechsel. Über das Zahnrad im Reiter Developer kannst du die neuen Inhalte sofort freischalten.
 
 ## Neu in 0.4.33
 
@@ -218,7 +225,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.33-de: `860e86f005bfb95f1de53872d3cea20b30ea304ad11c696c4cd0188283ccfa45`
+SHA-256 der APK 0.4.34-de: `706081b45113983e147d7847ae9cce909b873889d9e346e1980b6465a5560e80`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
