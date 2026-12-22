@@ -1,8 +1,13 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.29-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.30-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.30
+
+- Maya führt den Verkauf mit türkisem Visier, Headset und orangefarbenem Halstuch. Leo trägt am Aufzug einen dunkelblauen Helm mit zwei gelben Pfeilen, Gehörschutz und Funkgerät.
+- Im Fahrrad- und Motorradhof siehst du die beiden auf den Schaltflächen, in „Mein Team“ und in den Personalakten. Alle Ränge, Fähigkeiten und Spielstände bleiben erhalten.
 
 ## Neu in 0.4.29
 
@@ -194,7 +199,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.29-de: `a171a2ba02d1c1fbaa1525b71a41c940c29e47bd392e081203fd145759a947ea`
+SHA-256 der APK 0.4.30-de: `2156f85bc9150759a8fe4039a5ab42a704ae2b6edad0dc5e5ff1a5bef2116c6b`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
