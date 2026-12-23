@@ -1,8 +1,14 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.34-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
+**Scrap Legends 0.4.35-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
 unter Android 14 bestanden. Android hat die APK regulär installiert und das
 Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+## Neu in 0.4.35
+
+- Ist der Aufzug voll, beginnt die nächste Fahrt bei der nächsten wartenden Ebene weiter unten. Nach der letzten Ebene geht es wieder oben los. Das gilt für alle Höfe und Challenges, manuell und mit Manager.
+- Am Aufzug siehst du die Abholebene. E3 steht für Ebene 3. Volle Lager sind in der Challenge hervorgehoben.
+- Die Traglast und die Regeln für Manager bleiben gleich. Du kannst mit deinem bisherigen Spielstand weiterspielen.
 
 ## Neu in 0.4.34
 
@@ -225,7 +231,7 @@ da dabei der lokale Spielstand verloren geht.
 Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.34-de: `706081b45113983e147d7847ae9cce909b873889d9e346e1980b6465a5560e80`
+SHA-256 der APK 0.4.35-de: `85857c0ab957b2450e7b65a6507fbdbbfb1dcf3f76b26aa8b8470509febe4631`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
