@@ -1,8 +1,22 @@
 # Scrap Legends · Android-Download
 
-**Scrap Legends 0.4.35-de** hat den Google-Play-Protect-Scan im Pixel-7-Emulator
-unter Android 14 bestanden. Android hat die APK regulär installiert und das
-Spiel ist gestartet. Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+**[Scrap Legends 0.4.40-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.40-de/Scrap-Legends.apk)**
+
+Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
+Lass die bisherige App installiert. Das Update von 0.4.39-de lief im Android-Emulator
+mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
+Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
+
+**Bis 0.4.35-de** wurde ein anderer Signierschlüssel verwendet. Ein direktes Update
+ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
+außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
+
+## Neu seit 0.4.35
+
+- Beim Start prüft das Spiel automatisch auf stabile Updates. Offline kannst du weiterspielen.
+- Die Münze bringt doppeltes Tempo oder halbierte Kosten. Auf Stufe 90 ist das Tempo garantiert.
+- Ab Challenge-Stufe 3 ist die Schatzkiste alle drei aktiven Minuten bereit.
+- Ab Challenge-Stufe 5 kannst du alle fünf aktiven Minuten eine Runde starten. Tippe 30 Sekunden lang auf die Arbeiter der leuchtenden Ebene, um zusätzliche Ladungen zu sammeln.
 
 ## Neu in 0.4.35
 
@@ -223,15 +237,15 @@ für den Testspielstand. Beim regulären Aktualisieren bleiben die Spielstände 
 
 ## Updateprüfung
 
-Über **Zahnrad → Infos → Auf Updates prüfen** fragt das Spiel die
-öffentliche GitHub-API ab. Ein GitHub-Konto ist nicht nötig. Das Spiel überträgt
-keine Spielstände und funktioniert offline. Die bisherige App nicht deinstallieren,
-da dabei der lokale Spielstand verloren geht.
+Unter **Zahnrad → Infos → Auf Updates prüfen** kannst du jederzeit selbst nachsehen.
+Wähle **Update auf GitHub ansehen** und tippe im Browser oben auf
+**Scrap-Legends.apk herunterladen**. Die Installation bestätigst du in Android.
+Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 
-Diese stabile Version ist **debug-signiert**, Android 5.0+ (ARMv7, ARM64, x86_64).
+Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.35-de: `85857c0ab957b2450e7b65a6507fbdbbfb1dcf3f76b26aa8b8470509febe4631`
+SHA-256 der APK 0.4.40-de: `815da423d4461a98bc329143162009a11c267da93ca71e4f4bc4c2d84d0ac5fd`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
