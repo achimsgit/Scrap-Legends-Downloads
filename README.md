@@ -1,15 +1,20 @@
 # Scrap Legends · Android-Download
 
-**[Scrap Legends 0.4.41-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.41-de/Scrap-Legends.apk)**
+**[Scrap Legends 0.4.42-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.42-de/Scrap-Legends.apk)**
 
 Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
-Lass die bisherige App installiert. Das Update von 0.4.40-de lief im Android-Emulator
+Lass die bisherige App installiert. Das Update von 0.4.41-de lief im Android-Emulator
 mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
 Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
 **Bis 0.4.35-de** wurde ein anderer Signierschlüssel verwendet. Ein direktes Update
 ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
 außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
+
+## Neu in 0.4.42
+
+- Bei der Forschung in der Hütte und im Werkstattbüro siehst du vor dem Kauf, wie viele Umweltmarken übrig bleiben. Nach dem Kauf aktualisiert sich der Vorrat sofort.
+- Nur in dieser Version kannst du nach einem Sieg über **Nächste Challenge** direkt wieder wählen. Bestätige den Start, um die neue Runde zu beginnen. Die erste gewonnene Runde zählt für den Monatsbonus. Einmalige Erfolge bleiben erhalten und lassen sich nur einmal abholen.
 
 ## Neu in 0.4.41
 
@@ -251,7 +256,7 @@ Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.41-de: `1272f93e8a4007ac6b6b92984570e4bd3cfaad7cb4012ff4a41918d94440319a`
+SHA-256 der APK 0.4.42-de: `25866f495e5ebb4c8bc0d02be63686f4be8c6492f7e08da728b2cb66409e3f33`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
