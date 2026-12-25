@@ -1,9 +1,9 @@
 # Scrap Legends · Android-Download
 
-**[Scrap Legends 0.4.42-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.42-de/Scrap-Legends.apk)**
+**[Scrap Legends 0.4.43-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.43-de/Scrap-Legends.apk)**
 
 Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
-Lass die bisherige App installiert. Das Update von 0.4.41-de lief im Android-Emulator
+Lass die bisherige App installiert. Das Update von 0.4.42-de lief im Android-Emulator
 mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
 Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
@@ -11,10 +11,16 @@ Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
 außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
 
+## Neu in 0.4.43
+
+- Die Hütte bietet **Küste klar!** und **Leuchtfeuer**. Nach einem Sieg steht die andere Geschichte oben. Auch in 0.4.43 kannst du über **Nächste Challenge** direkt weiterspielen.
+- Läuft „Küste klar!“ nach deinem ersten Sieg schon ein zweites Mal, wähle **Pause → Zu Leuchtfeuer → Jetzt wechseln**. Erst mit deiner Bestätigung endet die Küstenrunde. Ihr Umsatz und Ausbau verfallen. Verdiente Marken, Würfel und Erfolge bleiben erhalten. Für „Leuchtfeuer“ hast du fünf Tage.
+- Die Arbeiter laufen gleichmässig auf gleich langen Wegen. Produktion und Prämien bleiben unverändert.
+
 ## Neu in 0.4.42
 
 - Bei der Forschung in der Hütte und im Werkstattbüro siehst du vor dem Kauf, wie viele Umweltmarken übrig bleiben. Nach dem Kauf aktualisiert sich der Vorrat sofort.
-- Nur in dieser Version kannst du nach einem Sieg über **Nächste Challenge** direkt wieder wählen. Bestätige den Start, um die neue Runde zu beginnen. Die erste gewonnene Runde zählt für den Monatsbonus. Einmalige Erfolge bleiben erhalten und lassen sich nur einmal abholen.
+- In der Testphase kannst du nach einem Sieg über **Nächste Challenge** direkt wieder wählen. Bestätige den Start, um die neue Runde zu beginnen. Die erste gewonnene Runde zählt für den Monatsbonus. Einmalige Erfolge bleiben erhalten und lassen sich nur einmal abholen.
 
 ## Neu in 0.4.41
 
@@ -256,7 +262,7 @@ Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.42-de: `25866f495e5ebb4c8bc0d02be63686f4be8c6492f7e08da728b2cb66409e3f33`
+SHA-256 der APK 0.4.43-de: `8f3a28ebda3feabc3515265f14f2b3550fe1879324759ec234bbfbe962d67e99`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
