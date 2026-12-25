@@ -1,15 +1,21 @@
 # Scrap Legends · Android-Download
 
-**[Scrap Legends 0.4.44-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.44-de/Scrap-Legends.apk)**
+**[Scrap Legends 0.4.45-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.45-de/Scrap-Legends.apk)**
 
 Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
-Lass die bisherige App installiert. Das Update von 0.4.43-de lief im Android-Emulator
+Lass die bisherige App installiert. Das Update von 0.4.44-de lief im Android-Emulator
 mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
 Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
 **Bis 0.4.35-de** wurde ein anderer Signierschlüssel verwendet. Ein direktes Update
 ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
 außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
+
+## Neu in 0.4.45
+
+- In dieser Testversion kannst du nach dem Abholen einer Prämie oder dem Ablauf eines normalen Lieferauftrags sofort den nächsten annehmen. Das gilt auch für bereits laufende Wartezeiten.
+- Ein roter Punkt am Haus zeigt während der Challenge an, dass auf einem deiner Schrottplätze eine Lieferung fertig ist. Du kannst die Prämie wie gewohnt am Klemmbrett abholen.
+- Die nächste Challenge kannst du nach einem Sieg weiterhin direkt auswählen.
 
 ## Neu in 0.4.44
 
@@ -268,7 +274,7 @@ Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.44-de: `89b077519fb4cfc55c7eba3b125fa5429d4f0ba068765b4d5129086f2981c9dd`
+SHA-256 der APK 0.4.45-de: `51f356429f7a3ffe0308d9ecdcb821136886268fb9781a5d169cd8a83e9ec317`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
