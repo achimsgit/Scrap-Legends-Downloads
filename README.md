@@ -1,9 +1,9 @@
 # Scrap Legends · Android-Download
 
-**[Scrap Legends 0.4.43-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.43-de/Scrap-Legends.apk)**
+**[Scrap Legends 0.4.44-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.44-de/Scrap-Legends.apk)**
 
 Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
-Lass die bisherige App installiert. Das Update von 0.4.42-de lief im Android-Emulator
+Lass die bisherige App installiert. Das Update von 0.4.43-de lief im Android-Emulator
 mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
 Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
@@ -11,10 +11,16 @@ Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
 außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
 
+## Neu in 0.4.44
+
+- In **Küste klar!** und **Leuchtfeuer** kannst du alle drei aktiven Minuten angeln. Tippe oben auf den Schwimmer und bei jedem Biss auf den leuchtenden Köder. Jeder der vier Fänge bringt 30 Sekunden Einnahmen aller offenen Ebenen inklusive aktiver 2×-Tempoboni.
+- Die beiden Geschichten haben die gleichen Umsatzziele und Prämien. Neue Runden dauern drei Tage. Bei laufenden Runden bleiben die Frist und bereits verdiente Belohnungen erhalten.
+- Nach dem Sieg kannst du über **Nächste Challenge** direkt weiterspielen.
+
 ## Neu in 0.4.43
 
 - Die Hütte bietet **Küste klar!** und **Leuchtfeuer**. Nach einem Sieg steht die andere Geschichte oben. Auch in 0.4.43 kannst du über **Nächste Challenge** direkt weiterspielen.
-- Läuft „Küste klar!“ nach deinem ersten Sieg schon ein zweites Mal, wähle **Pause → Zu Leuchtfeuer → Jetzt wechseln**. Erst mit deiner Bestätigung endet die Küstenrunde. Ihr Umsatz und Ausbau verfallen. Verdiente Marken, Würfel und Erfolge bleiben erhalten. Für „Leuchtfeuer“ hast du fünf Tage.
+- Läuft „Küste klar!“ nach deinem ersten Sieg schon ein zweites Mal, wähle **Pause → Zu Leuchtfeuer → Jetzt wechseln**. Erst mit deiner Bestätigung endet die Küstenrunde. Ihr Umsatz und Ausbau verfallen. Verdiente Marken, Würfel und Erfolge bleiben erhalten.
 - Die Arbeiter laufen gleichmässig auf gleich langen Wegen. Produktion und Prämien bleiben unverändert.
 
 ## Neu in 0.4.42
@@ -262,7 +268,7 @@ Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.43-de: `8f3a28ebda3feabc3515265f14f2b3550fe1879324759ec234bbfbe962d67e99`
+SHA-256 der APK 0.4.44-de: `89b077519fb4cfc55c7eba3b125fa5429d4f0ba068765b4d5129086f2981c9dd`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
