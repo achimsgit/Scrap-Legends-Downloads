@@ -1,15 +1,21 @@
 # Scrap Legends · Android-Download
 
-**[Scrap Legends 0.4.48-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.48-de/Scrap-Legends.apk)**
+**[Scrap Legends 0.4.49-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.49-de/Scrap-Legends.apk)**
 
 Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
-Lass die bisherige App installiert. Das Update von 0.4.47-de lief im Android-Emulator
+Lass die bisherige App installiert. Das Update von 0.4.48-de lief im Android-Emulator
 mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
 Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
 **Bis 0.4.35-de** wurde ein anderer Signierschlüssel verwendet. Ein direktes Update
 ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
 außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
+
+## Neu in 0.4.49
+
+- In **Küste klar!** und **Leuchtfeuer** erscheint der Schwimmer erst beim ersten Umsatzziel. Die ersten drei aktiven Minuten zählen ab dem Start der Challenge.
+- Begonnene Angelrunden bleiben beim Update gespeichert. Die vier Würfe, Fangprämien und Wartezeiten bleiben gleich.
+- Folgeaufträge und Challenges sind während der Testphase weiter sofort verfügbar.
 
 ## Neu in 0.4.48
 
@@ -292,7 +298,7 @@ Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.48-de: `29a2f89f2585e8be0c5b7b1a6f506ab684e009f584141625ef8e88d6d3d31408`
+SHA-256 der APK 0.4.49-de: `6e832bd263fca8ff94eeca07d35a120eccd78e20d778466c86d0d14bb1d49c8b`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
