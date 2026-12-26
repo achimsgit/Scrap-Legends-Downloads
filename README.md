@@ -1,15 +1,22 @@
 # Scrap Legends · Android-Download
 
-**[Scrap Legends 0.4.45-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.45-de/Scrap-Legends.apk)**
+**[Scrap Legends 0.4.46-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.46-de/Scrap-Legends.apk)**
 
 Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
-Lass die bisherige App installiert. Das Update von 0.4.44-de lief im Android-Emulator
+Lass die bisherige App installiert. Das Update von 0.4.45-de lief im Android-Emulator
 mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
 Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
 **Bis 0.4.35-de** wurde ein anderer Signierschlüssel verwendet. Ein direktes Update
 ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
 außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
+
+## Neu in 0.4.46
+
+- Tippe im Hauptspiel auf die Sprechblase oder in der Challenge auf **Pause → Feedback**. Über den gekoppelten Direktkanal kannst du Vorschläge senden und Rückfragen im Spiel beantworten. Ein Spielbild wird nur angehängt, wenn du es nach der Vorschau bestätigst.
+- Für die einmalige Kopplung kannst du den privaten QR-Code scannen oder seinen Text einfügen. Die Kamera wird nur zum Scannen verwendet. Alternativ kannst du mit Zugang zum privaten GitHub-Projekt einen Vorschlag dort einreichen.
+- Beim Abholen eines Goldauftrags bekommst du zusätzlich **1 Perk-Punkt**. Ein Auftrag mit doppeltem Verkaufserlös bringt **2 Perk-Punkte**.
+- Während der Testphase bleiben Folgeaufträge und die nächste Challenge nach einem Sieg sofort verfügbar.
 
 ## Neu in 0.4.45
 
@@ -274,7 +281,7 @@ Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.45-de: `51f356429f7a3ffe0308d9ecdcb821136886268fb9781a5d169cd8a83e9ec317`
+SHA-256 der APK 0.4.46-de: `94d7e946c13a8369d90a69ab886f384ea05b0056021e556c97978a21fc795cf6`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
