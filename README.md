@@ -1,15 +1,21 @@
 # Scrap Legends · Android-Download
 
-**[Scrap Legends 0.4.47-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.47-de/Scrap-Legends.apk)**
+**[Scrap Legends 0.4.48-de herunterladen](https://github.com/achimsgit/Scrap-Legends-Downloads/releases/download/v0.4.48-de/Scrap-Legends.apk)**
 
 Ab **0.4.36-de** kannst du die APK öffnen und **Aktualisieren** wählen.
-Lass die bisherige App installiert. Das Update von 0.4.46-de lief im Android-Emulator
+Lass die bisherige App installiert. Das Update von 0.4.47-de lief im Android-Emulator
 mit dem bisherigen Spielstand. Play Protect war dort nicht verfügbar.
 Bei einer Warnung bitte abbrechen und Play Protect aktiv lassen.
 
 **Bis 0.4.35-de** wurde ein anderer Signierschlüssel verwendet. Ein direktes Update
 ist damit nicht möglich. Sichere und prüfe deinen Spielstand vor einem Wechsel
 außerhalb der App. Eine Deinstallation löscht auch interne Sicherungen.
+
+## Neu in 0.4.48
+
+- Normale Aufträge zählen jetzt auch frisch produzierte Teile bei geschlossener App. Manager sammeln, solange Platz ist. Die Frist bleibt bei einer Stunde.
+- Rechtzeitig fertige Lieferungen bleiben abholbereit. Beim Öffnen siehst du, auf welchem Hof eine Prämie wartet. Der Verkauf pausiert weiterhin offline.
+- Während der Testphase bleiben Folgeaufträge und Challenges sofort verfügbar.
 
 ## Neu in 0.4.47
 
@@ -286,7 +292,7 @@ Die Prüfung benötigt kein GitHub-Konto und überträgt keine Spielstände.
 Die APK ist mit dem **Release-Schlüssel** signiert und unterstützt Android 5.0+ (ARMv7, ARM64, x86_64).
 Noch keine Store- oder F-Droid-Veröffentlichung. Grafische Platzhalter sind enthalten.
 
-SHA-256 der APK 0.4.47-de: `669b226859c5a50a6db4760496a5edb1b351be58776036f344de04a7753300dd`
+SHA-256 der APK 0.4.48-de: `29a2f89f2585e8be0c5b7b1a6f506ab684e009f584141625ef8e88d6d3d31408`
 
 Die Projektlizenz steht in `LICENSE`; die vollständigen mitgelieferten
 Engine-/Schrift-/Bibliotheksnotizen in `NOTICES.txt` und im Spiel.
